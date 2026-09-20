@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-09-20T20:08:53.907Z",
-  "manually_updated": "2026-06-04",
-  "is_stale": true,
+  "updated_at": "2026-09-20T20:11:27.136Z",
+  "manually_updated": "2026-09-20",
+  "is_stale": false,
   "source": "Manuel guncelleme — GlobalPetrolPrices.com referans alinarak",
   "source_url": "https://www.globalpetrolprices.com/diesel_prices/",
   "update_note": "Otomatik API yok. Aylik manuel guncelleme gereklidir.",
@@ -9,10 +9,10 @@
     "turkey": {
       "TR": {
         "name": "Turkiye",
-        "diesel_try_per_liter": 66.3,
+        "diesel_try_per_liter": 98.1,
         "diesel_eur_per_liter": null,
         "currency": "TRY",
-        "note": "EPDK haftalik belirleme — hakedis.org referans"
+        "note": "EPDK haftalik belirleme; 20.09.2026 Hatay/Adana pompa ~98.1 TL/L"
       }
     },
     "bdt": {
