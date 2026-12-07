@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T07:54:03.530Z",
+  "updated_at": "2026-12-07T21:02:56.040Z",
   "is_stale": false,
   "sources": [
     "tcmb",
@@ -12,234 +12,234 @@
   ],
   "try": {
     "usd": {
-      "bid": 50.8084,
-      "ask": 50.8999,
+      "bid": 50.9287,
+      "ask": 51.0205,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "eur": {
-      "bid": 54.8849,
-      "ask": 54.9838,
+      "bid": 55.2517,
+      "ask": 55.3512,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "gbp": {
-      "bid": 65.6076,
-      "ask": 65.9496,
+      "bid": 66.0875,
+      "ask": 66.432,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "chf": {
-      "bid": 59.4017,
-      "ask": 59.7831,
+      "bid": 59.6303,
+      "ask": 60.0131,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "jpy": {
-      "bid": 31.4794,
-      "ask": 31.6879,
+      "bid": 31.6531,
+      "ask": 31.8627,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "sar": {
-      "bid": 13.5365,
-      "ask": 13.5609,
+      "bid": 13.5674,
+      "ask": 13.5919,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "aed": {
-      "bid": 13.756,
-      "ask": 13.936,
+      "bid": 13.7887,
+      "ask": 13.9691,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "azn": {
-      "bid": 29.7198,
-      "ask": 30.1087,
+      "bid": 29.7901,
+      "ask": 30.18,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "cny": {
-      "bid": 7.5746,
-      "ask": 7.6737,
+      "bid": 7.5975,
+      "ask": 7.6969,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "kzt": {
-      "bid": 0.11016,
-      "ask": 0.1116,
+      "bid": 0.11041,
+      "ask": 0.11186,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "krw": {
-      "bid": 0.03818,
-      "ask": 0.03868,
+      "bid": 0.03858,
+      "ask": 0.03909,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "qar": {
-      "bid": 13.8573,
-      "ask": 14.0386,
+      "bid": 13.8915,
+      "ask": 14.0733,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "rub": {
-      "bid": 0.6081,
-      "ask": 0.61606,
+      "bid": 0.60974,
+      "ask": 0.61772,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "cad": {
-      "bid": 35.5329,
-      "ask": 35.6931,
+      "bid": 35.7713,
+      "ask": 35.9326,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "aud": {
-      "bid": 33.3077,
-      "ask": 33.5249,
+      "bid": 33.5182,
+      "ask": 33.7368,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "sek": {
-      "bid": 4.8611,
-      "ask": 4.9114,
+      "bid": 4.9041,
+      "ask": 4.9548,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "nok": {
-      "bid": 5.1068,
-      "ask": 5.1411,
+      "bid": 5.1383,
+      "ask": 5.1728,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "dkk": {
-      "bid": 7.3328,
-      "ask": 7.3689,
+      "bid": 7.3817,
+      "ask": 7.418,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "ron": {
-      "bid": 10.2051,
-      "ask": 10.3386,
+      "bid": 10.2716,
+      "ask": 10.406,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "pkr": {
-      "bid": 0.18287,
-      "ask": 0.18527,
+      "bid": 0.18334,
+      "ask": 0.18573,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "kwd": {
-      "bid": 163.2427,
-      "ask": 165.3788,
+      "bid": 163.6292,
+      "ask": 165.7703,
       "source": "tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xau_gram": {
-      "bid": 6184.79,
-      "ask": 6185.54,
+      "bid": 6200.23,
+      "ask": 6201.26,
       "source": "truncgil",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xau_ceyrek": {
-      "bid": 10141,
-      "ask": 10294,
+      "bid": 10136,
+      "ask": 10302,
       "source": "truncgil",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xau_yarim": {
-      "bid": 20283,
-      "ask": 20465,
+      "bid": 20271,
+      "ask": 20479,
       "source": "truncgil",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xau_tam": {
-      "bid": 40438,
-      "ask": 40895,
+      "bid": 40418,
+      "ask": 40896,
       "source": "truncgil",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xau_cumhuriyet": {
-      "bid": 41496,
-      "ask": 41834,
+      "bid": 41475,
+      "ask": 41866,
       "source": "truncgil",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "gel": {
-      "bid": 19.651,
-      "ask": 19.651,
+      "bid": 19.7006,
+      "ask": 19.7006,
       "source": "nbg+tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "byn": {
-      "bid": 16.7903,
-      "ask": 16.7903,
+      "bid": 16.7946,
+      "ask": 16.7946,
       "source": "fawaz",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "uzs": {
-      "bid": 0.004212,
-      "ask": 0.004212,
+      "bid": 0.004216,
+      "ask": 0.004216,
       "source": "cbu+tcmb",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "huf": {
-      "bid": 0.1487,
-      "ask": 0.1487,
+      "bid": 0.1499,
+      "ask": 0.1499,
       "source": "frankfurter",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "iqd": {
       "bid": 0.033702,
       "ask": 0.033702,
       "source": "fawaz",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xag_gram": {
-      "bid": 75.7625,
-      "ask": 75.7625,
+      "bid": 75.1371,
+      "ask": 75.1371,
       "source": "fawaz",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     },
     "xpt_gram": {
-      "bid": 2263.2183,
-      "ask": 2263.2183,
+      "bid": 2281.302,
+      "ask": 2281.302,
       "source": "fawaz",
-      "updated_at": "2026-12-07T07:53:59.747Z",
+      "updated_at": "2026-12-07T21:02:52.180Z",
       "stale": false
     }
   }
