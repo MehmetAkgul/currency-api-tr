@@ -1,100 +1,100 @@
 {
-  "date": "2026-06-01",
-  "updated_at": "2026-06-07T10:21:15.075Z",
-  "bulletin_date": "2026-06-01",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-27T14:56:28.246Z",
+  "bulletin_date": "2026-12-21",
   "is_stale": false,
   "source": "EuroOilWatch — EC Weekly Oil Bulletin",
   "source_url": "https://eurooilwatch.com/api/v1/prices",
   "countries": {
     "AT": {
       "name": "Austria",
-      "diesel_eur_per_liter": 1.83,
-      "petrol_eur_per_liter": 1.735
+      "diesel_eur_per_liter": 1.893,
+      "petrol_eur_per_liter": 1.636
     },
     "BE": {
       "name": "Belgium",
-      "diesel_eur_per_liter": 2.079,
-      "petrol_eur_per_liter": 1.85
+      "diesel_eur_per_liter": 1.981,
+      "petrol_eur_per_liter": 1.692
     },
     "BG": {
       "name": "Bulgaria",
-      "diesel_eur_per_liter": 1.706,
-      "petrol_eur_per_liter": 1.53
+      "diesel_eur_per_liter": 1.668,
+      "petrol_eur_per_liter": 1.404
     },
     "HR": {
       "name": "Croatia",
-      "diesel_eur_per_liter": 1.785,
-      "petrol_eur_per_liter": 1.7
+      "diesel_eur_per_liter": 1.825,
+      "petrol_eur_per_liter": 1.615
     },
     "CY": {
       "name": "Cyprus",
-      "diesel_eur_per_liter": 1.802,
-      "petrol_eur_per_liter": 1.611
+      "diesel_eur_per_liter": 1.818,
+      "petrol_eur_per_liter": 1.459
     },
     "CZ": {
       "name": "Czechia",
-      "diesel_eur_per_liter": 1.584,
-      "petrol_eur_per_liter": 1.716
+      "diesel_eur_per_liter": 1.593,
+      "petrol_eur_per_liter": 1.527
     },
     "DK": {
       "name": "Denmark",
-      "diesel_eur_per_liter": 2.114,
-      "petrol_eur_per_liter": 2.392
+      "diesel_eur_per_liter": 1.92,
+      "petrol_eur_per_liter": 2.056
     },
     "EE": {
       "name": "Estonia",
-      "diesel_eur_per_liter": 1.802,
-      "petrol_eur_per_liter": 1.812
+      "diesel_eur_per_liter": 1.822,
+      "petrol_eur_per_liter": 1.633
     },
     "FI": {
       "name": "Finland",
-      "diesel_eur_per_liter": 2.296,
-      "petrol_eur_per_liter": 2.2
+      "diesel_eur_per_liter": 2.447,
+      "petrol_eur_per_liter": 2.073
     },
     "FR": {
       "name": "France",
-      "diesel_eur_per_liter": 2.045,
-      "petrol_eur_per_liter": 2.063
+      "diesel_eur_per_liter": 1.892,
+      "petrol_eur_per_liter": 1.934
     },
     "DE": {
       "name": "Germany",
-      "diesel_eur_per_liter": 1.86,
-      "petrol_eur_per_liter": 1.961
+      "diesel_eur_per_liter": 2.078,
+      "petrol_eur_per_liter": 1.904
     },
     "GR": {
       "name": "Greece",
-      "diesel_eur_per_liter": 1.74,
-      "petrol_eur_per_liter": 2.064
+      "diesel_eur_per_liter": 1.798,
+      "petrol_eur_per_liter": 1.882
     },
     "HU": {
       "name": "Hungary",
-      "diesel_eur_per_liter": 1.752,
-      "petrol_eur_per_liter": 1.687
+      "diesel_eur_per_liter": 1.791,
+      "petrol_eur_per_liter": 1.574
     },
     "IE": {
       "name": "Ireland",
-      "diesel_eur_per_liter": 1.922,
-      "petrol_eur_per_liter": 1.839
+      "diesel_eur_per_liter": 1.867,
+      "petrol_eur_per_liter": 1.689
     },
     "IT": {
       "name": "Italy",
-      "diesel_eur_per_liter": 2.019,
-      "petrol_eur_per_liter": 1.952
+      "diesel_eur_per_liter": 2.132,
+      "petrol_eur_per_liter": 1.868
     },
     "LV": {
       "name": "Latvia",
       "diesel_eur_per_liter": 1.824,
-      "petrol_eur_per_liter": 1.879
+      "petrol_eur_per_liter": 1.644
     },
     "LT": {
       "name": "Lithuania",
-      "diesel_eur_per_liter": 1.876,
-      "petrol_eur_per_liter": 1.79
+      "diesel_eur_per_liter": 2.037,
+      "petrol_eur_per_liter": 1.65
     },
     "LU": {
       "name": "Luxembourg",
-      "diesel_eur_per_liter": 1.73,
-      "petrol_eur_per_liter": 1.704
+      "diesel_eur_per_liter": 1.745,
+      "petrol_eur_per_liter": 1.558
     },
     "MT": {
       "name": "Malta",
@@ -103,43 +103,43 @@
     },
     "NL": {
       "name": "Netherlands",
-      "diesel_eur_per_liter": 2.161,
-      "petrol_eur_per_liter": 2.298
+      "diesel_eur_per_liter": 2.049,
+      "petrol_eur_per_liter": 2.088
     },
     "PL": {
       "name": "Poland",
-      "diesel_eur_per_liter": 1.467,
-      "petrol_eur_per_liter": 1.418
+      "diesel_eur_per_liter": 1.516,
+      "petrol_eur_per_liter": 1.311
     },
     "PT": {
       "name": "Portugal",
-      "diesel_eur_per_liter": 1.872,
-      "petrol_eur_per_liter": 1.937
+      "diesel_eur_per_liter": 1.906,
+      "petrol_eur_per_liter": 1.832
     },
     "RO": {
       "name": "Romania",
-      "diesel_eur_per_liter": 1.804,
-      "petrol_eur_per_liter": 1.836
+      "diesel_eur_per_liter": 1.9,
+      "petrol_eur_per_liter": 1.672
     },
     "SK": {
       "name": "Slovakia",
-      "diesel_eur_per_liter": 1.648,
-      "petrol_eur_per_liter": 1.737
+      "diesel_eur_per_liter": 1.718,
+      "petrol_eur_per_liter": 1.543
     },
     "SI": {
       "name": "Slovenia",
-      "diesel_eur_per_liter": 1.763,
-      "petrol_eur_per_liter": 1.719
+      "diesel_eur_per_liter": 1.683,
+      "petrol_eur_per_liter": 1.465
     },
     "ES": {
       "name": "Spain",
-      "diesel_eur_per_liter": 1.649,
-      "petrol_eur_per_liter": 1.548
+      "diesel_eur_per_liter": 1.606,
+      "petrol_eur_per_liter": 1.428
     },
     "SE": {
       "name": "Sweden",
-      "diesel_eur_per_liter": 1.82,
-      "petrol_eur_per_liter": 1.615
+      "diesel_eur_per_liter": 1.998,
+      "petrol_eur_per_liter": 1.622
     }
   }
 }
