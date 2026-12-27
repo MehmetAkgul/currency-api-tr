@@ -4,18 +4,18 @@ import { execSync } from 'child_process'
 const OUT_DIR = 'v1/fuel'
 const OUT_FILE = `${OUT_DIR}/bdt-diesel.json`
 
-// Otomatik API mevcut degil. Aylik manuel guncelleme gereklidir.
+// Otomatik API mevcut degil. Haftalik manuel guncelleme gereklidir (TR: EPDK haftalik belirleme).
 // Kaynak: https://www.globalpetrolprices.com/diesel_prices/
 const BASELINE_DATA = {
-  manually_updated: '2026-06-04',
+  manually_updated: '2026-09-20',
   source: 'Manuel guncelleme — GlobalPetrolPrices.com referans alinarak',
   source_url: 'https://www.globalpetrolprices.com/diesel_prices/',
-  update_note: 'Otomatik API yok. Aylik manuel guncelleme gereklidir.',
+  update_note: 'Otomatik API yok. Haftalik manuel guncelleme gereklidir.',
   regions: {
     turkey: {
       TR: {
         name: 'Turkiye',
-        diesel_try_per_liter: 46.5,
+        diesel_try_per_liter: 98.1,
         diesel_eur_per_liter: null,
         currency: 'TRY',
         note: 'EPDK haftalik belirleme',
@@ -82,7 +82,7 @@ const BASELINE_DATA = {
   },
 }
 
-const STALE_DAYS = 30
+const STALE_DAYS = 7
 
 function isStale(manuallyUpdated) {
   const updated = new Date(manuallyUpdated)

@@ -2,8 +2,8 @@ name: Update BDT Fuel Prices
 
 on:
   schedule:
-    # Her ayin 1'i 10:00 UTC — stale kontrol + updated_at refresh
-    - cron: '0 10 1 * *'
+    # Her Pazartesi 10:00 UTC — stale kontrol + updated_at refresh
+    - cron: '0 10 * * 1'
   workflow_dispatch:
 
 concurrency:
@@ -42,5 +42,5 @@ jobs:
         run: |
           IS_STALE=$(node -e "const d=require('./v1/fuel/bdt-diesel.json'); process.stdout.write(String(d.is_stale))")
           if [ "$IS_STALE" = "true" ]; then
-            echo "::warning::bdt-diesel.json is STALE — manually_updated is older than 30 days. Update scripts/fetch-fuel-bdt.js BASELINE_DATA."
+            echo "::warning::bdt-diesel.json is STALE — manually_updated is older than 7 days. Update scripts/fetch-fuel-bdt.js BASELINE_DATA."
           fi
